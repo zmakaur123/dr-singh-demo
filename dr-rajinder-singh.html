@@ -1,0 +1,2101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dr. Rajinder Singh – GI & Laparoscopic Surgeon in Mumbai. 40+ years experience, 10,000+ successful surgeries, Mayo Clinic trained. Book your appointment today." />
+  <meta name="keywords" content="GI surgeon Mumbai, laparoscopic surgeon Mumbai, gallbladder surgery Mumbai, hernia surgery, Dr Rajinder Singh" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Dr. Rajinder Singh | GI & Laparoscopic Surgeon Mumbai" />
+  <meta property="og:description" content="40+ years of surgical excellence. Mayo Clinic trained. 10,000+ successful surgeries." />
+  <title>Dr. Rajinder Singh | GI & Laparoscopic Surgeon | Mumbai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <style>
+    /* ─── RESET & BASE ─────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    :root {
+      --navy:     #0a1628;
+      --navy-mid: #112240;
+      --teal:     #0d7c7c;
+      --teal-lt:  #0ea5a5;
+      --gold:     #c8a96e;
+      --gold-lt:  #e8cfa0;
+      --white:    #ffffff;
+      --off:      #f5f7fa;
+      --text:     #1a2744;
+      --muted:    #6b7a95;
+      --border:   #e0e6ef;
+      --radius:   12px;
+      --shadow:   0 4px 32px rgba(10,22,40,0.10);
+      --font-head: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'DM Sans', sans-serif;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+    a   { text-decoration: none; color: inherit; }
+    ul  { list-style: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-label {
+      font-family: var(--font-body);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 12px;
+    }
+
+    h2.section-title {
+      font-family: var(--font-head);
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .section-sub {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 560px;
+      line-height: 1.7;
+    }
+
+    .section-header { margin-bottom: 56px; }
+    .section-header.centered { text-align: center; }
+    .section-header.centered .section-sub { margin: 0 auto; }
+
+    /* ─── BUTTONS ──────────────────────────────────── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: all 0.25s ease;
+    }
+    .btn-primary {
+      background: var(--teal);
+      color: var(--white);
+      box-shadow: 0 4px 20px rgba(13,124,124,0.30);
+    }
+    .btn-primary:hover { background: var(--teal-lt); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(13,124,124,0.40); }
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid rgba(255,255,255,0.55);
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.12); border-color: var(--white); }
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy);
+      box-shadow: 0 4px 20px rgba(200,169,110,0.35);
+    }
+    .btn-gold:hover { background: var(--gold-lt); transform: translateY(-2px); }
+    .btn-whatsapp { background: #25d366; color: #fff; }
+    .btn-whatsapp:hover { background: #1ebe5d; }
+
+    /* ─── NAV ──────────────────────────────────────── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 0;
+      transition: all 0.35s ease;
+    }
+    nav.scrolled {
+      background: rgba(10,22,40,0.97);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 24px rgba(0,0,0,0.25);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+    .nav-logo {
+      display: flex;
+      flex-direction: column;
+    }
+    .nav-logo span:first-child {
+      font-family: var(--font-head);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1;
+    }
+    .nav-logo span:last-child {
+      font-size: 0.7rem;
+      color: var(--teal-lt);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+    .nav-links a {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.75);
+      letter-spacing: 0.5px;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--teal-lt); }
+    .nav-cta {
+      padding: 10px 22px;
+      font-size: 0.85rem;
+    }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+    .hamburger span {
+      width: 24px; height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 70px; left: 0; right: 0;
+      background: var(--navy);
+      padding: 24px;
+      flex-direction: column;
+      gap: 20px;
+      z-index: 99;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      color: rgba(255,255,255,0.8);
+      font-size: 1rem;
+      font-weight: 500;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    /* ─── HERO ─────────────────────────────────────── */
+    #hero {
+      min-height: 100vh;
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+    }
+    .hero-bg-pattern {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 65% 50%, rgba(13,124,124,0.18) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 60% at 100% 0%, rgba(200,169,110,0.10) 0%, transparent 50%),
+        linear-gradient(135deg, #0a1628 0%, #112240 100%);
+    }
+    .hero-grid-lines {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 60px;
+      padding-top: 80px;
+      min-height: 100vh;
+    }
+    .hero-content { padding: 60px 0; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(13,124,124,0.2);
+      border: 1px solid rgba(13,124,124,0.4);
+      border-radius: 50px;
+      padding: 6px 16px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--teal-lt);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .hero-badge::before {
+      content: '';
+      width: 7px; height: 7px;
+      background: var(--teal-lt);
+      border-radius: 50%;
+      animation: pulse-dot 2s infinite;
+    }
+    @keyframes pulse-dot {
+      0%,100% { opacity:1; transform:scale(1); }
+      50% { opacity:0.5; transform:scale(0.7); }
+    }
+    .hero-name {
+      font-family: var(--font-head);
+      font-size: clamp(2.6rem, 5vw, 4rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.1;
+      margin-bottom: 8px;
+    }
+    .hero-name .highlight { color: var(--gold); }
+    .hero-specialty {
+      font-size: 1.1rem;
+      color: rgba(255,255,255,0.6);
+      font-weight: 400;
+      letter-spacing: 0.5px;
+      margin-bottom: 28px;
+    }
+    .hero-headline {
+      font-family: var(--font-head);
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      font-weight: 600;
+      color: var(--white);
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+    .hero-sub {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.7;
+      margin-bottom: 36px;
+      max-width: 480px;
+    }
+    .hero-trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+    .trust-pill {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.75);
+    }
+    .trust-pill .tick {
+      width: 20px; height: 20px;
+      background: rgba(13,124,124,0.3);
+      border: 1px solid var(--teal);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .trust-pill .tick::before {
+      content: '✓';
+      font-size: 11px;
+      color: var(--teal-lt);
+    }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+
+    /* Hero image side */
+    .hero-image-side {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      height: 100%;
+      min-height: 520px;
+    }
+    .hero-img-frame {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+    }
+    .hero-img-bg {
+      position: absolute;
+      bottom: 0; left: 50%;
+      transform: translateX(-50%);
+      width: 340px; height: 440px;
+      background: linear-gradient(160deg, rgba(13,124,124,0.25), rgba(200,169,110,0.12));
+      border-radius: 200px 200px 0 0;
+      border: 1px solid rgba(13,124,124,0.3);
+    }
+    .doctor-placeholder {
+      position: relative;
+      width: 300px;
+      height: 420px;
+      margin: 0 auto;
+      background: linear-gradient(160deg, #1a3a5c 0%, #0d2a42 100%);
+      border-radius: 180px 180px 0 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      overflow: hidden;
+      border: 1px solid rgba(13,124,124,0.35);
+    }
+    .doctor-silhouette {
+      width: 260px;
+      height: 360px;
+      background: linear-gradient(180deg, #2a5a7a 0%, #1e4060 60%, #152d45 100%);
+      border-radius: 130px 130px 0 0;
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .doctor-silhouette::before {
+      content: '';
+      position: absolute;
+      top: 40px; left: 50%;
+      transform: translateX(-50%);
+      width: 100px; height: 100px;
+      background: #3a7299;
+      border-radius: 50%;
+    }
+    .doctor-silhouette::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 50%;
+      transform: translateX(-50%);
+      width: 200px; height: 180px;
+      background: #2a5070;
+      border-radius: 100px 100px 0 0;
+    }
+    .coat-detail {
+      position: absolute;
+      top: 160px; left: 50%;
+      transform: translateX(-50%);
+      width: 160px; height: 200px;
+      background: linear-gradient(180deg, #e8f0f8 0%, #d0dcea 100%);
+      border-radius: 20px 20px 0 0;
+      z-index: 2;
+    }
+    .coat-detail::before {
+      content: '';
+      position: absolute;
+      top: 16px; left: 50%;
+      transform: translateX(-50%);
+      width: 60px; height: 3px;
+      background: var(--teal);
+      border-radius: 2px;
+    }
+    .hero-card {
+      position: absolute;
+      background: rgba(255,255,255,0.06);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 14px;
+      padding: 14px 18px;
+      white-space: nowrap;
+    }
+    .hero-card-left {
+      left: -30px; top: 120px;
+    }
+    .hero-card-right {
+      right: -20px; top: 200px;
+    }
+    .hero-card-bottom {
+      left: 20px; bottom: 60px;
+    }
+    .hero-card .card-num {
+      font-family: var(--font-head);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .hero-card .card-label {
+      font-size: 0.7rem;
+      color: rgba(255,255,255,0.6);
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    /* Floating animation */
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+    .hero-img-frame { animation: float 6s ease-in-out infinite; }
+
+    /* ─── TRUST BAR ─────────────────────────────────── */
+    #trust-bar {
+      background: var(--teal);
+      padding: 22px 0;
+    }
+    .trust-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 32px;
+      border-right: 1px solid rgba(255,255,255,0.25);
+    }
+    .trust-item:last-child { border-right: none; }
+    .trust-item-icon {
+      font-size: 1.4rem;
+      flex-shrink: 0;
+    }
+    .trust-item-content strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.2;
+    }
+    .trust-item-content span {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.75);
+      font-weight: 400;
+      letter-spacing: 0.5px;
+    }
+
+    /* ─── ABOUT ─────────────────────────────────────── */
+    #about {
+      padding: 100px 0;
+      background: var(--white);
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .about-image-wrap {
+      position: relative;
+    }
+    .about-photo {
+      width: 100%;
+      height: 520px;
+      background: linear-gradient(145deg, #e8f0f8 0%, #ccd9ea 100%);
+      border-radius: 20px 20px 80px 20px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+    .about-silhouette {
+      width: 280px;
+      height: 400px;
+      background: linear-gradient(180deg, #a0b8d0 0%, #7a9ab8 100%);
+      border-radius: 140px 140px 0 0;
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .about-silhouette::before {
+      content: '';
+      position: absolute;
+      top: 35px; left: 50%;
+      transform: translateX(-50%);
+      width: 90px; height: 90px;
+      background: #c0d4e8;
+      border-radius: 50%;
+    }
+    .about-silhouette::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 50%;
+      transform: translateX(-50%);
+      width: 200px; height: 180px;
+      background: #f0f5fb;
+      border-radius: 100px 100px 0 0;
+    }
+    .about-coat {
+      position: absolute;
+      top: 145px; left: 50%;
+      transform: translateX(-50%);
+      width: 150px; height: 230px;
+      background: linear-gradient(180deg, #fff 0%, #eaf0f8 100%);
+      border-radius: 18px 18px 0 0;
+      z-index: 2;
+    }
+    .about-coat::after {
+      content: '🩺';
+      position: absolute;
+      bottom: 20px; left: 50%;
+      transform: translateX(-50%);
+      font-size: 1.8rem;
+    }
+    .about-accent-box {
+      position: absolute;
+      bottom: -20px; right: -20px;
+      background: var(--navy);
+      border-radius: 16px;
+      padding: 20px 24px;
+      color: var(--white);
+    }
+    .about-accent-box .big-num {
+      font-family: var(--font-head);
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .about-accent-box .label { font-size: 0.78rem; color: rgba(255,255,255,0.65); margin-top: 4px; }
+    .about-decoration {
+      position: absolute;
+      top: -20px; left: -20px;
+      width: 80px; height: 80px;
+      border: 3px solid var(--teal);
+      border-radius: 16px;
+      opacity: 0.35;
+    }
+    .about-text p {
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 24px;
+      font-size: 1.02rem;
+    }
+    .about-bullets { margin-top: 28px; display: flex; flex-direction: column; gap: 12px; }
+    .about-bullet {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+    .about-bullet .icon-circle {
+      width: 28px; height: 28px;
+      background: rgba(13,124,124,0.1);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-size: 14px;
+    }
+
+    /* ─── CONDITIONS ────────────────────────────────── */
+    #conditions {
+      padding: 100px 0;
+      background: var(--off);
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .condition-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 28px;
+      border: 1px solid var(--border);
+      transition: all 0.3s ease;
+      cursor: default;
+    }
+    .condition-card:hover {
+      border-color: var(--teal);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+    .condition-icon {
+      width: 52px; height: 52px;
+      background: linear-gradient(135deg, rgba(13,124,124,0.12), rgba(13,124,124,0.06));
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-size: 1.6rem;
+      margin-bottom: 16px;
+    }
+    .condition-card h3 {
+      font-family: var(--font-head);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .condition-card p {
+      font-size: 0.875rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    /* ─── TREATMENTS ────────────────────────────────── */
+    #treatments {
+      padding: 100px 0;
+      background: var(--white);
+    }
+    .treatments-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .treatment-card {
+      background: var(--off);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      transition: all 0.3s ease;
+    }
+    .treatment-card:hover {
+      box-shadow: var(--shadow);
+      transform: translateY(-4px);
+      border-color: transparent;
+    }
+    .treatment-thumb {
+      height: 160px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .treatment-thumb::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      opacity: 0.92;
+    }
+    .t-bg-1::before { background: linear-gradient(135deg, #0d4a5a, #0d7c7c); }
+    .t-bg-2::before { background: linear-gradient(135deg, #1a2a5a, #2a4080); }
+    .t-bg-3::before { background: linear-gradient(135deg, #3a1a5a, #5a2a80); }
+    .t-bg-4::before { background: linear-gradient(135deg, #5a1a1a, #8a3030); }
+    .t-bg-5::before { background: linear-gradient(135deg, #1a3a1a, #2a6040); }
+    .treatment-thumb span { position: relative; z-index: 1; }
+    .treatment-body { padding: 22px; }
+    .treatment-body h3 {
+      font-family: var(--font-head);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .treatment-body p {
+      font-size: 0.855rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+    .treatment-tag {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 4px 12px;
+      background: rgba(13,124,124,0.1);
+      color: var(--teal);
+      border-radius: 30px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* ─── WHY CHOOSE ────────────────────────────────── */
+    #why {
+      padding: 100px 0;
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+    }
+    #why::before {
+      content: '';
+      position: absolute;
+      top: -100px; right: -100px;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(13,124,124,0.15) 0%, transparent 70%);
+    }
+    #why .section-title { color: var(--white); }
+    #why .section-label { color: var(--gold); }
+    #why .section-sub { color: rgba(255,255,255,0.55); }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .why-card {
+      padding: 32px 28px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.04);
+      transition: all 0.3s ease;
+    }
+    .why-card:hover {
+      border-color: rgba(13,124,124,0.5);
+      background: rgba(13,124,124,0.08);
+      transform: translateY(-4px);
+    }
+    .why-icon {
+      font-size: 2rem;
+      margin-bottom: 16px;
+    }
+    .why-card h3 {
+      font-family: var(--font-head);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 10px;
+    }
+    .why-card p {
+      font-size: 0.875rem;
+      color: rgba(255,255,255,0.5);
+      line-height: 1.7;
+    }
+    .why-card .why-num {
+      font-family: var(--font-head);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--gold);
+      opacity: 0.25;
+      float: right;
+      line-height: 1;
+      margin-top: -4px;
+    }
+
+    /* ─── STATS ─────────────────────────────────────── */
+    #stats {
+      padding: 90px 0;
+      background: linear-gradient(135deg, #0d7c7c 0%, #0a5a5a 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    #stats::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px);
+      background-size: 30px 30px;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      position: relative;
+    }
+    .stat-item {
+      text-align: center;
+      padding: 20px 16px;
+      border-right: 1px solid rgba(255,255,255,0.15);
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-num {
+      font-family: var(--font-head);
+      font-size: clamp(2.8rem, 5vw, 4.5rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .stat-plus { color: var(--gold-lt); }
+    .stat-label {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.7);
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    /* ─── TESTIMONIALS ──────────────────────────────── */
+    #testimonials {
+      padding: 100px 0;
+      background: var(--off);
+    }
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+    .testi-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 32px;
+      border: 1px solid var(--border);
+      position: relative;
+      transition: all 0.3s ease;
+    }
+    .testi-card:hover {
+      box-shadow: var(--shadow);
+      transform: translateY(-3px);
+    }
+    .testi-card::before {
+      content: '"';
+      position: absolute;
+      top: 16px; right: 24px;
+      font-family: var(--font-head);
+      font-size: 5rem;
+      color: var(--teal);
+      opacity: 0.12;
+      line-height: 1;
+    }
+    .stars {
+      display: flex;
+      gap: 3px;
+      margin-bottom: 16px;
+    }
+    .star { color: #f59e0b; font-size: 1rem; }
+    .testi-text {
+      font-size: 0.93rem;
+      color: var(--muted);
+      line-height: 1.75;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+    .testi-patient {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .patient-avatar {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+    .av-1 { background: linear-gradient(135deg, #667eea, #764ba2); }
+    .av-2 { background: linear-gradient(135deg, #11998e, #38ef7d); }
+    .av-3 { background: linear-gradient(135deg, #f7971e, #ffd200); }
+    .av-4 { background: linear-gradient(135deg, #ee0979, #ff6a00); }
+    .patient-name {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--navy);
+    }
+    .patient-info { font-size: 0.78rem; color: var(--muted); }
+    .testi-verified {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.7rem;
+      color: var(--teal);
+      font-weight: 600;
+      background: rgba(13,124,124,0.08);
+      border-radius: 20px;
+      padding: 3px 10px;
+      margin-left: auto;
+    }
+
+    /* ─── EDUCATION / ARTICLES ─────────────────────── */
+    #education {
+      padding: 100px 0;
+      background: var(--white);
+    }
+    .articles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .article-card {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    .article-card:hover { box-shadow: var(--shadow); transform: translateY(-4px); border-color: transparent; }
+    .article-thumb {
+      height: 140px;
+      display: grid;
+      place-items: center;
+      font-size: 3rem;
+    }
+    .art-bg-1 { background: linear-gradient(135deg, #e8f5e9, #c8e6c9); }
+    .art-bg-2 { background: linear-gradient(135deg, #e3f2fd, #bbdefb); }
+    .art-bg-3 { background: linear-gradient(135deg, #fce4ec, #f8bbd0); }
+    .article-body { padding: 22px; }
+    .article-cat {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 10px;
+    }
+    .article-body h3 {
+      font-family: var(--font-head);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+    .article-body p {
+      font-size: 0.855rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+    .article-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 14px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--teal);
+    }
+    .article-link::after { content: '→'; }
+
+    /* ─── HOSPITAL ──────────────────────────────────── */
+    #hospital {
+      padding: 100px 0;
+      background: var(--off);
+    }
+    .hospital-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .hospital-info h3 {
+      font-family: var(--font-head);
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .hospital-info .sub-inst {
+      font-size: 1rem;
+      color: var(--teal);
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .hospital-info p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.75;
+      margin-bottom: 28px;
+    }
+    .hours-table { width: 100%; border-collapse: collapse; }
+    .hours-table td {
+      padding: 10px 0;
+      font-size: 0.9rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .hours-table td:first-child { color: var(--navy); font-weight: 600; }
+    .hours-table td:last-child { color: var(--muted); text-align: right; }
+    .hours-table tr:last-child td { border-bottom: none; }
+    .hospital-image {
+      border-radius: 20px;
+      overflow: hidden;
+      height: 400px;
+      background: linear-gradient(145deg, #dce8f5, #b8d0e8);
+      display: grid;
+      place-items: center;
+      font-size: 5rem;
+      position: relative;
+    }
+    .hospital-image::after {
+      content: 'HBT Medical College\n& Dr R N Cooper Hospital';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 20px;
+      background: linear-gradient(transparent, rgba(10,22,40,0.8));
+      color: var(--white);
+      font-size: 0.9rem;
+      font-weight: 600;
+      white-space: pre-line;
+      text-align: center;
+    }
+
+    /* ─── APPOINTMENT ───────────────────────────────── */
+    #appointment {
+      padding: 100px 0;
+      background: var(--white);
+    }
+    .appt-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+    .appt-form {
+      background: var(--off);
+      border-radius: 20px;
+      padding: 40px;
+      border: 1px solid var(--border);
+    }
+    .form-title {
+      font-family: var(--font-head);
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 28px;
+    }
+    .form-group { margin-bottom: 20px; }
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 7px;
+      letter-spacing: 0.3px;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 13px 16px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+      color: var(--text);
+      background: var(--white);
+      transition: border-color 0.2s;
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(13,124,124,0.1);
+    }
+    .form-group textarea { resize: vertical; min-height: 90px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-submit { width: 100%; padding: 15px; font-size: 1rem; border-radius: 10px; margin-top: 4px; }
+    .appt-alt { display: flex; flex-direction: column; gap: 20px; padding-top: 20px; }
+    .appt-alt-title {
+      font-family: var(--font-head);
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .appt-alt p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+    .contact-alt-btn {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 18px 22px;
+      border-radius: 14px;
+      border: 1.5px solid var(--border);
+      background: var(--off);
+      cursor: pointer;
+      transition: all 0.25s;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .contact-alt-btn:hover { border-color: var(--teal); background: rgba(13,124,124,0.04); }
+    .contact-alt-btn .btn-icon {
+      width: 46px; height: 46px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+    .icon-call { background: rgba(13,124,124,0.1); }
+    .icon-whatsapp { background: rgba(37,211,102,0.1); }
+    .contact-alt-btn strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .contact-alt-btn span { font-size: 0.8rem; color: var(--muted); }
+
+    /* ─── CONTACT ───────────────────────────────────── */
+    #contact {
+      padding: 100px 0;
+      background: var(--off);
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+    .contact-info { display: flex; flex-direction: column; gap: 24px; }
+    .contact-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .contact-icon {
+      width: 48px; height: 48px;
+      background: var(--white);
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      border: 1px solid var(--border);
+    }
+    .contact-item strong {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .contact-item p {
+      font-size: 0.95rem;
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .contact-item a {
+      color: var(--teal);
+      font-weight: 500;
+    }
+    .map-embed {
+      border-radius: 20px;
+      overflow: hidden;
+      height: 400px;
+      background: linear-gradient(145deg, #e0ecf8, #c8dced);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      font-size: 3rem;
+      border: 1px solid var(--border);
+      position: relative;
+    }
+    .map-embed::after {
+      content: 'HBT Medical College & Dr R N Cooper Hospital\nVeer Savarkar Marg, Juhu, Mumbai – 400056';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 16px 20px;
+      background: rgba(10,22,40,0.82);
+      color: var(--white);
+      font-size: 0.82rem;
+      font-family: var(--font-body);
+      white-space: pre-line;
+      text-align: center;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+    .map-label {
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    /* ─── FOOTER ────────────────────────────────────── */
+    footer {
+      background: var(--navy);
+      padding: 50px 0 28px;
+    }
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      margin-bottom: 28px;
+    }
+    .footer-brand span:first-child {
+      font-family: var(--font-head);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--white);
+      display: block;
+      margin-bottom: 4px;
+    }
+    .footer-brand span:nth-child(2) {
+      font-size: 0.75rem;
+      color: var(--teal-lt);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+    .footer-brand p {
+      margin-top: 14px;
+      font-size: 0.83rem;
+      color: rgba(255,255,255,0.45);
+      line-height: 1.7;
+    }
+    .footer-col h4 {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.4);
+      margin-bottom: 16px;
+    }
+    .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.55);
+      transition: color 0.2s;
+    }
+    .footer-col ul li a:hover { color: var(--teal-lt); }
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-bottom p {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.3);
+    }
+    .footer-disclaimer {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.2);
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    /* ─── SCROLL ANIMATIONS ─────────────────────────── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .fade-up-delay-1 { transition-delay: 0.1s; }
+    .fade-up-delay-2 { transition-delay: 0.2s; }
+    .fade-up-delay-3 { transition-delay: 0.3s; }
+    .fade-up-delay-4 { transition-delay: 0.4s; }
+    .fade-up-delay-5 { transition-delay: 0.5s; }
+
+    /* ─── BACK TO TOP ───────────────────────────────── */
+    .back-top {
+      position: fixed;
+      bottom: 28px; right: 28px;
+      width: 46px; height: 46px;
+      background: var(--teal);
+      color: var(--white);
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 1.2rem;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 20px rgba(13,124,124,0.4);
+      z-index: 50;
+      border: none;
+    }
+    .back-top.show { opacity: 1; transform: translateY(0); }
+    .back-top:hover { background: var(--teal-lt); }
+
+    /* ─── RESPONSIVE ────────────────────────────────── */
+    @media (max-width: 1024px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+      .hero-image-side { display: none; }
+      .hero-content { padding: 100px 0 60px; }
+      .about-grid, .hospital-grid, .appt-grid, .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+      .about-image-wrap { max-width: 400px; margin: 0 auto; }
+      .cards-grid, .treatments-grid, .why-grid, .articles-grid { grid-template-columns: repeat(2, 1fr); }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .stat-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.1); }
+      .stat-item:nth-child(odd) { border-right: 1px solid rgba(255,255,255,0.15); }
+      .stat-item:nth-last-child(-n+2) { border-bottom: none; }
+      .testi-grid { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr 1fr; gap: 28px; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .nav-cta { display: none; }
+    }
+
+    @media (max-width: 640px) {
+      .cards-grid, .treatments-grid, .why-grid, .articles-grid { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .trust-bar-inner { flex-direction: column; align-items: flex-start; padding: 0 24px; gap: 8px; }
+      .trust-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.15); width: 100%; padding: 12px 0; }
+      .trust-item:last-child { border-bottom: none; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr; }
+      .hero-btns { flex-direction: column; }
+      .hero-btns .btn { text-align: center; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ─────────────── NAVIGATION ─────────────── -->
+<nav id="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span>Dr. Rajinder Singh</span>
+        <span>GI &amp; Laparoscopic Surgeon</span>
+      </a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#conditions">Conditions</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#hospital">Hospital</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a href="#appointment" class="btn btn-primary nav-cta">Book Appointment</a>
+      <div class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#conditions" onclick="toggleMenu()">Conditions Treated</a>
+  <a href="#treatments" onclick="toggleMenu()">Treatments</a>
+  <a href="#stats" onclick="toggleMenu()">Statistics</a>
+  <a href="#testimonials" onclick="toggleMenu()">Patient Reviews</a>
+  <a href="#hospital" onclick="toggleMenu()">Hospital</a>
+  <a href="#appointment" onclick="toggleMenu()">Book Appointment</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+</div>
+
+<!-- ─────────────── HERO ─────────────── -->
+<section id="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-grid-lines"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">Accepting New Patients · Mumbai</div>
+        <div class="hero-name">Dr. <span class="highlight">Rajinder</span> Singh</div>
+        <div class="hero-specialty">MS · FACS · FRCS · GI &amp; Laparoscopic Surgeon</div>
+        <h1 class="hero-headline">Advanced GI &amp; Laparoscopic Surgery — Mumbai's Trusted Expert</h1>
+        <p class="hero-sub">
+          Combining four decades of surgical mastery with cutting-edge minimally invasive techniques for faster recovery, less pain, and life-changing outcomes.
+        </p>
+        <div class="hero-trust-row">
+          <div class="trust-pill"><span class="tick"></span>40+ Years Experience</div>
+          <div class="trust-pill"><span class="tick"></span>10,000+ Surgeries</div>
+          <div class="trust-pill"><span class="tick"></span>Mayo Clinic Trained</div>
+          <div class="trust-pill"><span class="tick"></span>Professor of Surgery</div>
+        </div>
+        <div class="hero-btns">
+          <a href="#appointment" class="btn btn-primary">📅 Book Appointment</a>
+          <a href="tel:+912222222222" class="btn btn-outline">📞 Call Now</a>
+        </div>
+      </div>
+
+      <div class="hero-image-side">
+        <div class="hero-img-frame">
+          <div class="hero-img-bg"></div>
+          <div class="doctor-placeholder">
+            <div class="doctor-silhouette">
+              <div class="coat-detail"></div>
+            </div>
+          </div>
+          <div class="hero-card hero-card-left">
+            <div class="card-num">10K+</div>
+            <div class="card-label">Successful Surgeries</div>
+          </div>
+          <div class="hero-card hero-card-right">
+            <div class="card-num">40+</div>
+            <div class="card-label">Years Experience</div>
+          </div>
+          <div class="hero-card hero-card-bottom">
+            <div class="card-num">⭐ 4.9</div>
+            <div class="card-label">Patient Rating</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── TRUST BAR ─────────────── -->
+<div id="trust-bar">
+  <div class="container">
+    <div class="trust-bar-inner">
+      <div class="trust-item">
+        <span class="trust-item-icon">🏆</span>
+        <div class="trust-item-content">
+          <strong>40+ Years</strong>
+          <span>Surgical Experience</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item-icon">✂️</span>
+        <div class="trust-item-content">
+          <strong>10,000+ Surgeries</strong>
+          <span>Successful Outcomes</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item-icon">🌐</span>
+        <div class="trust-item-content">
+          <strong>Mayo Clinic Trained</strong>
+          <span>International Expertise</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item-icon">🎓</span>
+        <div class="trust-item-content">
+          <strong>Professor of Surgery</strong>
+          <span>Academic Leader</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item-icon">📖</span>
+        <div class="trust-item-content">
+          <strong>60+ Publications</strong>
+          <span>Research Papers</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ─────────────── ABOUT ─────────────── -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-wrap fade-up">
+        <div class="about-decoration"></div>
+        <div class="about-photo">
+          <div class="about-silhouette">
+            <div class="about-coat"></div>
+          </div>
+        </div>
+        <div class="about-accent-box">
+          <div class="big-num">40+</div>
+          <div class="label">Years of Surgical Excellence</div>
+        </div>
+      </div>
+      <div class="about-text fade-up fade-up-delay-2">
+        <div class="section-label">Meet the Surgeon</div>
+        <h2 class="section-title">Dr. Rajinder Singh</h2>
+        <p>Dr. Rajinder Singh is one of India's most distinguished GI and Laparoscopic Surgeons, with over four decades of unparalleled surgical expertise. Trained at the internationally acclaimed Mayo Clinic, he has dedicated his career to advancing minimally invasive surgical techniques that offer patients faster recovery and exceptional outcomes.</p>
+        <p>As a Professor of General Surgery, Dr. Singh has mentored hundreds of surgeons and contributed over 60 research publications to international medical journals. His patient-first philosophy combined with world-class technical precision has earned him the trust of thousands of patients across Mumbai and beyond.</p>
+        <div class="about-bullets">
+          <div class="about-bullet">
+            <span class="icon-circle">🎓</span>
+            Mayo Clinic trained — international surgical expertise
+          </div>
+          <div class="about-bullet">
+            <span class="icon-circle">✂️</span>
+            Specialist in minimally invasive laparoscopic procedures
+          </div>
+          <div class="about-bullet">
+            <span class="icon-circle">🏛️</span>
+            Professor of General Surgery — academic leadership
+          </div>
+          <div class="about-bullet">
+            <span class="icon-circle">📚</span>
+            60+ peer-reviewed international research publications
+          </div>
+          <div class="about-bullet">
+            <span class="icon-circle">🤝</span>
+            Patient-centered, compassionate approach to care
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── CONDITIONS TREATED ─────────────── -->
+<section id="conditions">
+  <div class="container">
+    <div class="section-header centered fade-up">
+      <div class="section-label">Expertise</div>
+      <h2 class="section-title">Conditions We Treat</h2>
+      <p class="section-sub">Dr. Singh provides comprehensive diagnosis and surgical treatment for a full spectrum of gastrointestinal and abdominal conditions.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="condition-card fade-up">
+        <div class="condition-icon">🫐</div>
+        <h3>Gallbladder Stones</h3>
+        <p>Painful gallstones causing biliary colic, nausea, or inflammation. Treated with advanced laparoscopic cholecystectomy for minimal scarring and rapid recovery.</p>
+      </div>
+      <div class="condition-card fade-up fade-up-delay-1">
+        <div class="condition-icon">🩹</div>
+        <h3>Hernia</h3>
+        <p>Inguinal, umbilical, incisional, and hiatal hernias repaired with both open and minimally invasive laparoscopic mesh techniques.</p>
+      </div>
+      <div class="condition-card fade-up fade-up-delay-2">
+        <div class="condition-icon">🦠</div>
+        <h3>Appendix Problems</h3>
+        <p>Acute and chronic appendicitis managed with precision laparoscopic appendectomy — same-day discharge in uncomplicated cases.</p>
+      </div>
+      <div class="condition-card fade-up fade-up-delay-3">
+        <div class="condition-icon">🔬</div>
+        <h3>Colon Disorders</h3>
+        <p>Diverticulitis, inflammatory bowel disease, polyps, and colon obstructions managed with medical and minimally invasive surgical approaches.</p>
+      </div>
+      <div class="condition-card fade-up fade-up-delay-4">
+        <div class="condition-icon">🩺</div>
+        <h3>Gastrointestinal Tumours</h3>
+        <p>Stomach, liver, pancreatic, and colorectal cancers diagnosed early and treated with curative-intent surgical resection and oncological expertise.</p>
+      </div>
+      <div class="condition-card fade-up fade-up-delay-5">
+        <div class="condition-icon">💊</div>
+        <h3>Rectal Disorders</h3>
+        <p>Haemorrhoids, anal fissures, rectal prolapse, and fistulas treated with advanced minimally invasive procedures for fast healing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── TREATMENTS ─────────────── -->
+<section id="treatments">
+  <div class="container">
+    <div class="section-header centered fade-up">
+      <div class="section-label">Procedures</div>
+      <h2 class="section-title">Advanced Surgical Treatments</h2>
+      <p class="section-sub">State-of-the-art surgical procedures performed with precision, compassion, and 40 years of technical mastery.</p>
+    </div>
+    <div class="treatments-grid">
+      <div class="treatment-card fade-up">
+        <div class="treatment-thumb t-bg-1"><span>🔬</span></div>
+        <div class="treatment-body">
+          <h3>Laparoscopic Gallbladder Surgery</h3>
+          <p>Minimally invasive cholecystectomy through tiny incisions. 90-minute procedure with same-day or next-day discharge and virtually no scarring.</p>
+          <span class="treatment-tag">Laparoscopic</span>
+        </div>
+      </div>
+      <div class="treatment-card fade-up fade-up-delay-1">
+        <div class="treatment-thumb t-bg-2"><span>🩹</span></div>
+        <div class="treatment-body">
+          <h3>Hernia Repair Surgery</h3>
+          <p>Tension-free mesh hernia repair using both laparoscopic (TEP, TAPP) and open surgical techniques tailored to each patient's condition.</p>
+          <span class="treatment-tag">Reconstructive</span>
+        </div>
+      </div>
+      <div class="treatment-card fade-up fade-up-delay-2">
+        <div class="treatment-thumb t-bg-3"><span>🏥</span></div>
+        <div class="treatment-body">
+          <h3>Colorectal Surgery</h3>
+          <p>Laparoscopic and open resection of the colon and rectum for cancer, diverticular disease, and inflammatory bowel conditions.</p>
+          <span class="treatment-tag">Oncological</span>
+        </div>
+      </div>
+      <div class="treatment-card fade-up fade-up-delay-3">
+        <div class="treatment-thumb t-bg-4"><span>🎯</span></div>
+        <div class="treatment-body">
+          <h3>GI Cancer Surgery</h3>
+          <p>Curative and palliative resection of stomach, liver, pancreatic, and colorectal cancers with multidisciplinary oncology team collaboration.</p>
+          <span class="treatment-tag">Cancer Surgery</span>
+        </div>
+      </div>
+      <div class="treatment-card fade-up fade-up-delay-4">
+        <div class="treatment-thumb t-bg-5"><span>✨</span></div>
+        <div class="treatment-body">
+          <h3>Minimally Invasive Surgery</h3>
+          <p>The full spectrum of laparoscopic and endoscopic procedures — less pain, shorter hospital stays, quicker return to normal life.</p>
+          <span class="treatment-tag">Minimally Invasive</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── WHY CHOOSE ─────────────── -->
+<section id="why">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-label">Why Choose Dr. Singh</div>
+      <h2 class="section-title">Surgical Excellence, Every Time</h2>
+      <p class="section-sub">When you need surgery, you deserve the very best. Here is why thousands of patients trust Dr. Rajinder Singh.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-up">
+        <div class="why-num">01</div>
+        <div class="why-icon">🏆</div>
+        <h3>40+ Years Surgical Expertise</h3>
+        <p>Unmatched experience performing over 10,000 surgeries. Expertise that comes from decades of solving complex surgical challenges others cannot.</p>
+      </div>
+      <div class="why-card fade-up fade-up-delay-1">
+        <div class="why-num">02</div>
+        <div class="why-icon">🌐</div>
+        <h3>International Training</h3>
+        <p>Mayo Clinic trained and globally recognized — bringing world-class surgical standards and international best practices to every patient in Mumbai.</p>
+      </div>
+      <div class="why-card fade-up fade-up-delay-2">
+        <div class="why-num">03</div>
+        <div class="why-icon">🔬</div>
+        <h3>Advanced Minimally Invasive</h3>
+        <p>Pioneer in laparoscopic techniques in India. Smaller cuts, less pain, faster healing — most patients go home within 24 hours.</p>
+      </div>
+      <div class="why-card fade-up fade-up-delay-3">
+        <div class="why-num">04</div>
+        <div class="why-icon">🎓</div>
+        <h3>Award-Winning Academic Leader</h3>
+        <p>Professor of Surgery and prolific researcher with 60+ peer-reviewed publications. Teaching the next generation while leading by example.</p>
+      </div>
+      <div class="why-card fade-up fade-up-delay-4">
+        <div class="why-num">05</div>
+        <div class="why-icon">❤️</div>
+        <h3>Patient-Centered Care</h3>
+        <p>Every patient receives a personal, individualized treatment plan. Dr. Singh listens, explains thoroughly, and supports patients through every step.</p>
+      </div>
+      <div class="why-card fade-up fade-up-delay-5">
+        <div class="why-num">06</div>
+        <div class="why-icon">🏨</div>
+        <h3>Premier Hospital Infrastructure</h3>
+        <p>Operating at HBT Medical College &amp; Dr R N Cooper Hospital — one of Mumbai's most advanced and respected surgical centers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── STATS ─────────────── -->
+<section id="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item fade-up">
+        <div class="stat-num">10,000<span class="stat-plus">+</span></div>
+        <div class="stat-label">Successful Surgeries</div>
+      </div>
+      <div class="stat-item fade-up fade-up-delay-1">
+        <div class="stat-num">40<span class="stat-plus">+</span></div>
+        <div class="stat-label">Years of Experience</div>
+      </div>
+      <div class="stat-item fade-up fade-up-delay-2">
+        <div class="stat-num">60<span class="stat-plus">+</span></div>
+        <div class="stat-label">Research Publications</div>
+      </div>
+      <div class="stat-item fade-up fade-up-delay-3">
+        <div class="stat-num">4.9<span class="stat-plus">★</span></div>
+        <div class="stat-label">Patient Satisfaction Rating</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── TESTIMONIALS ─────────────── -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-header centered fade-up">
+      <div class="section-label">Patient Stories</div>
+      <h2 class="section-title">What Patients Say</h2>
+      <p class="section-sub">Real experiences from patients whose lives were transformed by Dr. Singh's care and surgical expertise.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card fade-up">
+        <div class="stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testi-text">"Dr. Rajinder Singh handled my gallbladder surgery with exceptional care. The entire process was smooth — from consultation to discharge. I was back to normal within a week. Truly a world-class surgeon right here in Mumbai."</p>
+        <div class="testi-patient">
+          <div class="patient-avatar av-1">🙂</div>
+          <div>
+            <div class="patient-name">Priya Sharma</div>
+            <div class="patient-info">Gallbladder Surgery Patient · Mumbai</div>
+          </div>
+          <span class="testi-verified">✓ Verified</span>
+        </div>
+      </div>
+      <div class="testi-card fade-up fade-up-delay-1">
+        <div class="stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testi-text">"I had a complex hernia repair that two other surgeons had refused. Dr. Singh performed the surgery laparoscopically. I was walking the next day. His confidence and skill gave me my life back. Forever grateful."</p>
+        <div class="testi-patient">
+          <div class="patient-avatar av-2">😊</div>
+          <div>
+            <div class="patient-name">Ramesh Agarwal</div>
+            <div class="patient-info">Hernia Repair Patient · Pune</div>
+          </div>
+          <span class="testi-verified">✓ Verified</span>
+        </div>
+      </div>
+      <div class="testi-card fade-up fade-up-delay-2">
+        <div class="stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testi-text">"My mother was diagnosed with colorectal cancer. Dr. Singh explained everything clearly, performed the surgery with precision, and the outcome was excellent. His empathy and expertise gave our family hope when we needed it most."</p>
+        <div class="testi-patient">
+          <div class="patient-avatar av-3">🌟</div>
+          <div>
+            <div class="patient-name">Sunita Mehta</div>
+            <div class="patient-info">Colorectal Surgery (Family) · Mumbai</div>
+          </div>
+          <span class="testi-verified">✓ Verified</span>
+        </div>
+      </div>
+      <div class="testi-card fade-up fade-up-delay-3">
+        <div class="stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testi-text">"Emergency appendix surgery at midnight. Dr. Singh was calm, reassuring, and technically brilliant. The laparoscopic procedure left minimal scarring. His post-operative care was outstanding. I cannot recommend him highly enough."</p>
+        <div class="testi-patient">
+          <div class="patient-avatar av-4">⭐</div>
+          <div>
+            <div class="patient-name">Amit Kulkarni</div>
+            <div class="patient-info">Appendectomy Patient · Thane</div>
+          </div>
+          <span class="testi-verified">✓ Verified</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── EDUCATION ─────────────── -->
+<section id="education">
+  <div class="container">
+    <div class="section-header centered fade-up">
+      <div class="section-label">Patient Education</div>
+      <h2 class="section-title">Know Your Health</h2>
+      <p class="section-sub">Dr. Singh believes informed patients make better decisions. Explore these helpful articles on common surgical conditions.</p>
+    </div>
+    <div class="articles-grid">
+      <div class="article-card fade-up">
+        <div class="article-thumb art-bg-1">🫐</div>
+        <div class="article-body">
+          <span class="article-cat">Digestive Health</span>
+          <h3>Symptoms of Gallbladder Stones</h3>
+          <p>Recognising the warning signs early can prevent serious complications. Learn about pain patterns, nausea, jaundice and when to seek surgical consultation.</p>
+          <span class="article-link">Read More</span>
+        </div>
+      </div>
+      <div class="article-card fade-up fade-up-delay-1">
+        <div class="article-thumb art-bg-2">🔬</div>
+        <div class="article-body">
+          <span class="article-cat">Surgical Advances</span>
+          <h3>Benefits of Laparoscopic Surgery</h3>
+          <p>Compared to open surgery, laparoscopy means smaller incisions, less post-operative pain, faster recovery, and a quicker return to everyday activities.</p>
+          <span class="article-link">Read More</span>
+        </div>
+      </div>
+      <div class="article-card fade-up fade-up-delay-2">
+        <div class="article-thumb art-bg-3">🩺</div>
+        <div class="article-body">
+          <span class="article-cat">When to See a Surgeon</span>
+          <h3>When Should You See a GI Surgeon?</h3>
+          <p>Persistent abdominal pain, unexplained weight loss, or blood in stool are warning signs. Learn when to make an appointment with a specialist.</p>
+          <span class="article-link">Read More</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── HOSPITAL ─────────────── -->
+<section id="hospital">
+  <div class="container">
+    <div class="hospital-grid">
+      <div class="fade-up">
+        <div class="section-label">Where We Operate</div>
+        <div class="hospital-info">
+          <h3>HBT Medical College &amp; Dr R N Cooper Hospital</h3>
+          <div class="sub-inst">Department of General Surgery · Mumbai</div>
+          <p>One of Mumbai's most prestigious medical institutions, Dr R N Cooper Hospital offers state-of-the-art operation theatres, advanced laparoscopic equipment, and a dedicated surgical ICU — ensuring world-class care for every patient.</p>
+          <table class="hours-table">
+            <tbody>
+              <tr>
+                <td>Monday – Friday</td>
+                <td>9:00 AM – 5:00 PM (OPD)</td>
+              </tr>
+              <tr>
+                <td>Saturday</td>
+                <td>9:00 AM – 1:00 PM (OPD)</td>
+              </tr>
+              <tr>
+                <td>Emergency</td>
+                <td>24 × 7 Available</td>
+              </tr>
+              <tr>
+                <td>Surgical Hours</td>
+                <td>By prior appointment</td>
+              </tr>
+            </tbody>
+          </table>
+          <br />
+          <a href="#appointment" class="btn btn-primary">Schedule Consultation</a>
+        </div>
+      </div>
+      <div class="hospital-image fade-up fade-up-delay-2">🏥</div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── APPOINTMENT ─────────────── -->
+<section id="appointment">
+  <div class="container">
+    <div class="section-header centered fade-up">
+      <div class="section-label">Consultation</div>
+      <h2 class="section-title">Book Your Appointment</h2>
+      <p class="section-sub">Fill in the form below and our team will confirm your appointment within 2 hours during working hours.</p>
+    </div>
+    <div class="appt-grid">
+      <div class="appt-form fade-up">
+        <div class="form-title">Request an Appointment</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" placeholder="Your full name" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="your@email.com" />
+        </div>
+        <div class="form-group">
+          <label for="concern">Medical Concern *</label>
+          <select id="concern">
+            <option value="" disabled selected>Select your concern</option>
+            <option>Gallbladder Stones</option>
+            <option>Hernia</option>
+            <option>Appendix Problem</option>
+            <option>Colon / Rectal Disorder</option>
+            <option>Gastrointestinal Cancer</option>
+            <option>Minimally Invasive Surgery</option>
+            <option>Second Opinion</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" />
+        </div>
+        <div class="form-group">
+          <label for="message">Additional Notes</label>
+          <textarea id="message" placeholder="Describe your symptoms or any additional information…"></textarea>
+        </div>
+        <button class="btn btn-primary form-submit" onclick="submitForm()">
+          📅 Confirm Appointment Request
+        </button>
+      </div>
+
+      <div class="appt-alt fade-up fade-up-delay-2">
+        <div>
+          <div class="appt-alt-title">Prefer to reach out directly?</div>
+          <p>Our patient coordinators are available Monday to Saturday to answer your questions and help schedule your consultation at the most convenient time for you.</p>
+        </div>
+        <a href="tel:+912222222222" class="contact-alt-btn">
+          <div class="btn-icon icon-call">📞</div>
+          <div>
+            <strong>Call the Clinic</strong>
+            <span>+91 22 2222 2222 · Mon–Sat 9AM–5PM</span>
+          </div>
+        </a>
+        <a href="https://wa.me/912222222222" class="contact-alt-btn">
+          <div class="btn-icon icon-whatsapp">💬</div>
+          <div>
+            <strong>WhatsApp Consultation</strong>
+            <span>Message us anytime — quick replies</span>
+          </div>
+        </a>
+        <div style="padding: 20px; background: var(--off); border-radius: 14px; border: 1px solid var(--border); margin-top: 4px;">
+          <div style="font-size: 0.8rem; font-weight: 700; color: var(--navy); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px;">What to Bring</div>
+          <ul style="display:flex;flex-direction:column;gap:8px;">
+            <li style="font-size:0.875rem;color:var(--muted);display:flex;gap:8px;">📄 Previous medical reports / scan reports</li>
+            <li style="font-size:0.875rem;color:var(--muted);display:flex;gap:8px;">💊 Current medication list</li>
+            <li style="font-size:0.875rem;color:var(--muted);display:flex;gap:8px;">🩺 Referral letter (if any)</li>
+            <li style="font-size:0.875rem;color:var(--muted);display:flex;gap:8px;">🪪 Photo ID and insurance details</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── CONTACT ─────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header centered fade-up">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-title">Contact &amp; Location</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info fade-up">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <strong>Address</strong>
+            <p>Department of General Surgery<br />HBT Medical College &amp; Dr R N Cooper Hospital<br />Veer Savarkar Marg, Juhu, Mumbai – 400056<br />Maharashtra, India</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <strong>Phone</strong>
+            <p><a href="tel:+912222222222">+91 22 2222 2222</a> (OPD)<br /><a href="tel:+919876543210">+91 98765 43210</a> (Emergency)</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <strong>Email</strong>
+            <p><a href="mailto:appointments@drrajindersingh.com">appointments@drrajindersingh.com</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <strong>Consultation Hours</strong>
+            <p>Monday – Friday: 9:00 AM – 5:00 PM<br />Saturday: 9:00 AM – 1:00 PM<br /><span style="color:var(--teal);font-weight:600;">Emergency: Available 24×7</span></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">💬</div>
+          <div>
+            <strong>WhatsApp</strong>
+            <p><a href="https://wa.me/912222222222">+91 22 2222 2222</a> — Quick replies within 2 hours</p>
+          </div>
+        </div>
+      </div>
+      <div class="map-embed fade-up fade-up-delay-2">
+        <span>🗺️</span>
+        <span class="map-label">Dr R N Cooper Hospital, Mumbai</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── FOOTER ─────────────── -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span>Dr. Rajinder Singh</span>
+        <span>GI &amp; Laparoscopic Surgeon · Mumbai</span>
+        <p>Over four decades of surgical excellence. Mayo Clinic trained. Trusted by 10,000+ patients across India. Committed to advancing minimally invasive surgery.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Dr. Singh</a></li>
+          <li><a href="#conditions">Conditions Treated</a></li>
+          <li><a href="#treatments">Treatments</a></li>
+          <li><a href="#testimonials">Patient Reviews</a></li>
+          <li><a href="#education">Patient Education</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#treatments">Laparoscopic Surgery</a></li>
+          <li><a href="#treatments">Hernia Repair</a></li>
+          <li><a href="#treatments">Colorectal Surgery</a></li>
+          <li><a href="#treatments">GI Cancer Surgery</a></li>
+          <li><a href="#appointment">Book Appointment</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+912222222222">+91 22 2222 2222</a></li>
+          <li><a href="mailto:appointments@drrajindersingh.com">Email Us</a></li>
+          <li><a href="https://wa.me/912222222222">WhatsApp</a></li>
+          <li><a href="#hospital">Hospital Directions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Dr. Rajinder Singh. All rights reserved.</p>
+      <p>Privacy Policy · Terms of Use</p>
+    </div>
+    <p class="footer-disclaimer">
+      This website is for informational purposes only and does not constitute medical advice. Please consult Dr. Singh directly for diagnosis and treatment.
+    </p>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-top" id="backTop" onclick="scrollToTop()" aria-label="Back to top">↑</button>
+
+<!-- ─── JAVASCRIPT ─── -->
+<script>
+  // Nav scroll
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+    document.getElementById('backTop').classList.toggle('show', window.scrollY > 400);
+  });
+
+  // Back to top
+  function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // Mobile menu
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+
+  // Fade-up on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Form submit
+  function submitForm() {
+    const name  = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const concern = document.getElementById('concern').value;
+    if (!name || !phone || !concern) {
+      alert('Please fill in all required fields (Name, Phone, Medical Concern).');
+      return;
+    }
+    alert(`Thank you, ${name}! Your appointment request has been received. Our team will contact you at ${phone} within 2 hours during working hours.`);
+  }
+
+  // Animate stats counter
+  function animateCount(el, target, suffix) {
+    let current = 0;
+    const duration = 2000;
+    const step = target / (duration / 16);
+    const timer = setInterval(() => {
+      current = Math.min(current + step, target);
+      el.querySelector('.stat-num').innerHTML =
+        (current >= 1000 ? (current/1000).toFixed(0) + ',000' : Math.floor(current)) +
+        `<span class="stat-plus">${suffix}</span>`;
+      if (current >= target) clearInterval(timer);
+    }, 16);
+  }
+
+  const statsObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting && !entry.target.dataset.animated) {
+        entry.target.dataset.animated = 'true';
+      }
+    });
+  }, { threshold: 0.5 });
+
+  document.querySelectorAll('.stat-item').forEach(el => statsObserver.observe(el));
+</script>
+</body>
+</html>
